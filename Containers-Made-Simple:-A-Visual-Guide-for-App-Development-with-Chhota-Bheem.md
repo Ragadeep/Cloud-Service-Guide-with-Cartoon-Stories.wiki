@@ -2,11 +2,11 @@
 In the vibrant village of Dholakpur, Chhota Bheem and his friends were always up for a new adventure. One sunny day, they faced a curious problem: their favorite activities were getting mixed up and causing chaos.
 
 ## Meet the Characters
-Chhota Bheem: The brave and strong hero who always helps his friends.
-Raju: The young and enthusiastic boy who loves playing with toys.
-Chutki: The clever and kind girl who enjoys cooking delicious meals.
-Jaggu: The fun-loving monkey who loves to paint.
-Kalia: The sometimes mischievous but well-meaning boy.
+- Chhota Bheem: The brave and strong hero who always helps his friends.
+- Raju: The young and enthusiastic boy who loves playing with toys.
+- Chutki: The clever and kind girl who enjoys cooking delicious meals.
+- Jaggu: The fun-loving monkey who loves to paint.
+- Kalia: The sometimes mischievous but well-meaning boy.
 
 ## The Problem
 One day, Bheem noticed that Raju’s toys were getting mixed up with Chutki’s cooking ingredients, Jaggu’s paint was spilling on Kalia’s books, and everyone was frustrated.
@@ -23,10 +23,10 @@ Bheem had an idea. "Let’s use magical containers! These special containers wil
 ## Building the Magical Containers
 Bheem and his friends set to work creating their magical containers:
 
-Raju’s Toy Box: A container with all his favorite toys and games.
-Chutki’s Cooking Pot: A container that looked like a miniature kitchen, holding all her cooking ingredients and utensils.
-Jaggu’s Paint Palette: A container shaped like a giant paintbrush, with all his paints and brushes neatly organized inside.
-Kalia’s Book Bag: A sturdy container that looked like a miniature school bag, with his books and school supplies safely stored within.
+- Raju’s Toy Box: A container with all his favorite toys and games.
+- Chutki’s Cooking Pot: A container that looked like a miniature kitchen, holding all her cooking ingredients and utensils.
+- Jaggu’s Paint Palette: A container shaped like a giant paintbrush, with all his paints and brushes neatly organized inside.
+- Kalia’s Book Bag: A sturdy container that looked like a miniature school bag, with his books and school supplies safely stored within.
 
 ## The Magic of Containers
 Once everyone had their magical containers, something amazing happened. Raju could play with his toys without getting Chutki’s flour on them. Chutki could cook delicious meals without finding toys in her pot. Jaggu could paint without worrying about spilling paint on Kalia’s books. And Kalia could study without getting distracted by toys or paint.
