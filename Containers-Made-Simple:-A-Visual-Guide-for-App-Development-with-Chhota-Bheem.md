@@ -1,18 +1,19 @@
-Chhota Bheem and the Magical Containers
+# Chhota Bheem and the Magical Containers
 In the vibrant village of Dholakpur, Chhota Bheem and his friends were always up for a new adventure. One sunny day, they faced a curious problem: their favorite activities were getting mixed up and causing chaos.
 
-Meet the Characters
+# Meet the Characters
 Chhota Bheem: The brave and strong hero who always helps his friends.
 Raju: The young and enthusiastic boy who loves playing with toys.
 Chutki: The clever and kind girl who enjoys cooking delicious meals.
 Jaggu: The fun-loving monkey who loves to paint.
 Kalia: The sometimes mischievous but well-meaning boy.
-The Problem
+
+# The Problem
 One day, Bheem noticed that Raju’s toys were getting mixed up with Chutki’s cooking ingredients, Jaggu’s paint was spilling on Kalia’s books, and everyone was frustrated.
 
 Bheem gathered his friends and said, "We need a way to keep our things separate so we can enjoy our activities without causing a mess."
 
-The Plan: Magical Containers
+# The Plan: Magical Containers
 Bheem had an idea. "Let’s use magical containers! These special containers will keep all our things organized and separate, just like magic."
 
 "But what are magical containers?" asked Chutki, curious.
