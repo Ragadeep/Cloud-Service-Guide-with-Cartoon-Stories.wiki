@@ -1,3 +1,7 @@
+
+![_2f7dd40f-2e90-4ca1-bafc-8c1d48b50da8](https://github.com/Ragadeep/Cloud-Service-Guide-with-Cartoon-Stories/assets/39906721/6a35577a-4d28-40c0-ab51-f8ca13ef740d)
+
+
 ## Chhota Bheem and the Magical Containers
 In the vibrant village of Dholakpur, Chhota Bheem and his friends were always up for a new adventure. One sunny day, they faced a curious problem: their favorite activities were getting mixed up and causing chaos.
 
